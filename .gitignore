@@ -1,0 +1,5 @@
+/target
+/.vscode
+.env
+CLAUDE.md
+docker.sh
